@@ -1,0 +1,20 @@
+[
+    {
+        "id": "bot_1779978857750497",
+        "name": "Sample Bot",
+        "description": "This is a sample bot.",
+        "accentColor": "#FF5733",
+        "logoDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUA",
+        "totalQueries": 5,
+        "status": "active"
+    },
+    {
+        "id": "bot_1779978859735157",
+        "name": "AHPC Bot",
+        "description": "This is a sample bot.",
+        "accentColor": "#FF5733",
+        "logoDataURL": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUA",
+        "totalQueries": 5,
+        "status": "active"
+    }
+]
